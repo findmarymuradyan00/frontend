@@ -1,0 +1,47 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "1984",
+      "author": "George Orwell",
+      "photo": "https://covers.openlibrary.org/b/id/7222246-L.jpg",
+      "price": 79.99,
+      "comments":[]
+    },
+    {
+      "id": 2,
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "photo": "https://covers.openlibrary.org/b/id/8228691-L.jpg",
+      "price": 119.99,
+      "comments":[]
+
+    },
+    {
+      "id": 3,
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "photo": "https://covers.openlibrary.org/b/id/7222276-L.jpg",
+      "price": 49.99,
+      "comments":[]
+
+    },
+    {
+      "id": 4,
+      "title": "The Catcher in the Rye",
+      "author": "J.D. Salinger",
+      "photo": "https://covers.openlibrary.org/b/id/8231856-L.jpg",
+      "price": 25.0,
+      "comments":[]
+
+    },
+    {
+      "id": 5,
+      "title": "Animal Farm",
+      "author": "George Orwell",
+      "photo": "https://covers.openlibrary.org/b/id/8775111-L.jpg",
+      "price": 34.5,
+      "comments":[]
+    }
+  ]
+}
