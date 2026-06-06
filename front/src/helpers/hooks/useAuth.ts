@@ -4,6 +4,7 @@ import { Http } from "../../configs/api";
 import { useNavigate } from "react-router-dom";
 
 type ReturnValue = [Account | null, (acc: Account) => void];
+
 export const useAuth = (): ReturnValue => {
   const [user, setUser] = useState<Account | null>(null);
 

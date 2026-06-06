@@ -1,23 +1,17 @@
 import { useState } from "react";
 import { Privacy } from "./components/Privacy";
 import { Password } from "./components/Password";
-import { Avatar } from "./components/Avatar";
-import { Theme } from "./components/Theme";
 
-type Tab = "privacy" | "password" | "avatar" | "theme";
+type Tab = "privacy" | "password" ;
 
 const tabs: { id: Tab; label: string; icon: string }[] = [
   { id: "privacy", label: "Privacy", icon: "🔒" },
   { id: "password", label: "Password", icon: "🔑" },
-  { id: "avatar", label: "Avatar", icon: "🖼️" },
-  { id: "theme", label: "Theme", icon: "🎨" },
 ];
 
 const panels: Record<Tab, React.ReactNode> = {
   privacy: <Privacy />,
   password: <Password />,
-  avatar: <Avatar />,
-  theme: <Theme />,
 };
 
 export const Settings = () => {

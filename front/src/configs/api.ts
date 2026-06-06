@@ -1,7 +1,8 @@
 import axios from "axios";
 
+export const BASE = "http://localhost:4002"
 export const Http = axios.create({
-    baseURL:"http://localhost:4002"
+    baseURL: BASE
 })
 
 Http.interceptors.request.use((request)=>{

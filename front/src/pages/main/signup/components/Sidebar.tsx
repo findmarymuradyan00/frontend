@@ -1,11 +1,15 @@
 import type React from "react"
-import { NavLink } from "react-router-dom"
+import { NavLink, useNavigate } from "react-router-dom"
 import type { NavItem } from "../../../../helpers/types"
-
 
 type Props = {navItems: NavItem[]}
 export const Sidebar:React.FC<Props> = ({navItems}) =>{
 
+  const navigate = useNavigate()
+  const handleLogOut = () => {
+    localStorage.removeItem("auth_token")
+    navigate("/login")
+  }
 
     return(
         <>
@@ -57,10 +61,10 @@ export const Sidebar:React.FC<Props> = ({navItems}) =>{
           </nav>
 
           {/* Log out */}
-          <div className="relative z-10 px-4 pb-8 pt-4">
-            <div className="h-px bg-white/10 mb-4" />
-            <button className="w-full flex items-center gap-3 px-4 py-3 rounded-2xl text-sm font-semibold text-white/50 hover:text-white/85 hover:bg-white/8 tracking-wide transition-all duration-200">
-              <span className="text-base leading-none">⊗</span>
+          <div className="relative z-10 px-4 pb-8 pt-4 ">
+            <div className="h-px bg-white/10 mb-4 "  />
+            <button onClick={handleLogOut } className="w-full flex items-center gap-3 px-4 py-3 rounded-2xl cursor-pointer text-sm font-semibold text-white/50 hover:text-white/85 hover:bg-white/8 tracking-wide transition-all duration-200">
+              <span className="text-base leading-none ">⊗</span>
               Log out
             </button>
           </div>

@@ -8,6 +8,7 @@ import { Followers } from "../pages/auth/followers";
 import { Followings } from "../pages/auth/followings";
 import { Posts } from "../pages/auth/posts";
 import { Messages } from "../pages/auth/messages";
+import { UserAccount } from "../pages/auth/account";
 
 export const routes = createBrowserRouter([
     {
@@ -29,7 +30,9 @@ export const routes = createBrowserRouter([
             {path:"followers", element:<Followers/>},
             {path:"posts", element:<Posts/>},
             {path:"messages", element:<Messages/>},
-            {path:"followings", element:<Followings/>}
+            {path:"followings", element:<Followings/>},
+            {path:":username", element:<UserAccount/>},
+            
         ]
     }
     
