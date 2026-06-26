@@ -1,0 +1,10 @@
+{
+    "users": [
+        { "id": 1, "name": "Alice Johnson", "gender": "female", "salary": 72000 },
+        { "id": 2, "name": "Bob Smith", "gender": "male", "salary": 65000 },
+        { "id": 3, "name": "Carol White", "gender": "female", "salary": 89000 },
+        { "id": 4, "name": "David Brown", "gender": "male", "salary": 54000 },
+        { "id": 5, "name": "Eva Martinez", "gender": "female", "salary": 91000 },
+        { "id": 6, "name": "Frank Lee", "gender": "male", "salary": 61000 }
+    ]
+}
