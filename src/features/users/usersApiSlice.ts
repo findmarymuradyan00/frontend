@@ -37,15 +37,24 @@ export const usersApiSlice = createApi({
     }),
     addUser: build.mutation<User, Omit<User, "id">>({
       query: body => ({ url: "/users", method: "POST", body }),
-      invalidatesTags: ["User"],
+      async onQueryStarted(_, { dispatch, queryFulfilled }) {
+        await queryFulfilled
+        dispatch(usersApiSlice.util.invalidateTags(["User"]))
+      },
     }),
     updateUser: build.mutation<User, User>({
       query: ({ id, ...body }) => ({ url: `/users/${id}`, method: "PUT", body }),
-      invalidatesTags: ["User"],
+      async onQueryStarted(_, { dispatch, queryFulfilled }) {
+        await queryFulfilled
+        dispatch(usersApiSlice.util.invalidateTags(["User"]))
+      },
     }),
     deleteUser: build.mutation<User, string>({
       query: id => ({ url: `/users/${id}`, method: "DELETE" }),
-      invalidatesTags: ["User"],
+      async onQueryStarted(_, { dispatch, queryFulfilled }) {
+        await queryFulfilled
+        dispatch(usersApiSlice.util.invalidateTags(["User"]))
+      },
     }),
   }),
 })

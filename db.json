@@ -1,20 +1,6 @@
 {
   "users": [
     {
-      "name": "lljd",
-      "surname": "ksjhiuve",
-      "email": "hsbd@jch.com",
-      "salary": "45000",
-      "id": "A54fk04Cllk"
-    },
-    {
-      "name": "Alice",
-      "surname": "Johnson",
-      "email": "alice@example.com",
-      "salary": "45000",
-      "id": "B65gl15Dmml"
-    },
-    {
       "name": "Bob",
       "surname": "Smith",
       "email": "bob@example.com",
