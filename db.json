@@ -1,0 +1,89 @@
+{
+  "users": [
+    {
+      "name": "lljd",
+      "surname": "ksjhiuve",
+      "email": "hsbd@jch.com",
+      "salary": "45000",
+      "id": "A54fk04Cllk"
+    },
+    {
+      "name": "Alice",
+      "surname": "Johnson",
+      "email": "alice@example.com",
+      "salary": "45000",
+      "id": "B65gl15Dmml"
+    },
+    {
+      "name": "Bob",
+      "surname": "Smith",
+      "email": "bob@example.com",
+      "salary": "52000",
+      "id": "C76hm26Ennl"
+    },
+    {
+      "name": "Carol",
+      "surname": "Williams",
+      "email": "carol@example.com",
+      "salary": "38000",
+      "id": "D87in37Foom"
+    },
+    {
+      "name": "David",
+      "surname": "Brown",
+      "email": "david@example.com",
+      "salary": "61000999",
+      "id": "E98jo48Gppp"
+    },
+    {
+      "name": "Eve",
+      "surname": "Davis",
+      "email": "eve@example.com",
+      "salary": "47000",
+      "id": "F09kp59Hqqq"
+    },
+    {
+      "name": "Frank",
+      "surname": "Miller",
+      "email": "frank@example.com",
+      "salary": "55000",
+      "id": "G10lq60Irrr"
+    },
+    {
+      "name": "Grace",
+      "surname": "Wilson",
+      "email": "grace@example.com",
+      "salary": "49000",
+      "id": "H21mr71Jsss"
+    },
+    {
+      "name": "Henry",
+      "surname": "Moore",
+      "email": "henry@example.com",
+      "salary": "58000",
+      "id": "I32ns82Kttt"
+    },
+    {
+      "name": "Ivy",
+      "surname": "Taylor",
+      "email": "ivy@example.com",
+      "salary": "42000",
+      "id": "J43ot93Luuu"
+    },
+    {
+      "name": "Jack",
+      "surname": "Anderson",
+      "email": "jack@example.com",
+      "salary": "51000",
+      "id": "K54pu04Mvvv"
+    },
+    {
+      "name": "Kate",
+      "surname": "Thomas",
+      "email": "kate@example.com",
+      "salary": "46000",
+      "id": "L65qv15Wwww"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
